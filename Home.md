@@ -13,6 +13,7 @@
 6. Click on the last frame of each gif and select a delay before switching to next gif.
 ![](https://github.com/ONSvisual/migration/blob/master/gifs/6.png)
 7. You can merge as many gifs you want, just repeat the steps above. When you're happy with the result click `File` and `Save for Web`. A settings window appears, you can ignore it and click `Save` or play with different adjustments.
+![](https://github.com/ONSvisual/migration/blob/master/gifs/7.png)
 8. ...And Bob's your uncle
 ![](https://github.com/ONSvisual/migration/blob/master/gifs/gif.gif)
 
